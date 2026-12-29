@@ -13,7 +13,7 @@ app.get("/", (req, res) => {
 mongoose
     .connect(MONGO_URI)
     .then(() => {
-        console.log("MongoDB connected successfully");
+        console.log("MongoDB Database connected successfully");
         app.listen(PORT, () => {
             console.log(`Server is running on port ${PORT}`);
         });
